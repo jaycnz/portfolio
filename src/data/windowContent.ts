@@ -96,8 +96,7 @@ export const windowContent: Record<string, WindowContent> = {
     ],
     // links: [{ label: 'My TikTok', href: 'https://www.tiktok.com/@jay.chn' }],
     slides: [
-    //   { type: 'embed', src: 'https://www.youtube.com/embed/JP2PTDJBiSw', title: 'YouTube video 1' },
-    //   { type: 'embed', src: 'https://www.tiktok.com/embed/v2/7561240156532018450', title: 'TikTok video 1' },
+      { type: 'embed', src: 'https://youtube.com/embed/z9dEqsTcEbs?si=TcSM-keAczZKHEEQ', title: 'Video editing 1' },
     //   { type: 'embed', src: 'https://www.tiktok.com/embed/v2/7578053869645647124', title: 'TikTok video 2' },
     //   { type: 'embed', src: 'https://www.youtube.com/embed/MhNvv3z2KkM', title: 'YouTube video 2' },
     ],
