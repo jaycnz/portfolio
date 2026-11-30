@@ -125,7 +125,7 @@ export function PhotoStack({
 
   return (
     <div
-      className={`relative shrink-0 ${className}`}
+      className={`relative z-0 shrink-0 ${className}`}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
